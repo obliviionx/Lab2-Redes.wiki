@@ -40,4 +40,7 @@ PC6
 
 
 
-5. Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
+2. Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.
+
+SW1
+![Captura de Pantalla 2022-09-26 a la(s) 6 33 27 p  m](https://user-images.githubusercontent.com/93276000/192398736-8ed397ed-7b67-445d-8681-51d132e69614.png)
