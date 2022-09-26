@@ -14,29 +14,29 @@ PC1
 
 PC2
 
-![image](https://user-images.githubusercontent.com/87861344/192396558-c0e0826f-ab10-4249-b58f-745080e32fbd.png)
+![Captura de Pantalla 2022-09-26 a la(s) 6 28 49 p  m](https://user-images.githubusercontent.com/93276000/192398281-c9763c99-5140-4b36-9ba4-9808d258958c.png)
+
  
  
 PC3
 
-![image](https://user-images.githubusercontent.com/87861344/192396573-7beb48d9-f65e-4205-81cf-c8e7187c7800.png)
+![Captura de Pantalla 2022-09-26 a la(s) 6 29 40 p  m](https://user-images.githubusercontent.com/93276000/192398373-4dcc80dc-34b8-452a-98ef-e57797937777.png)
+
  
  
 PC4
 
-![image](https://user-images.githubusercontent.com/87861344/192396594-e64fa908-2dc0-451f-ba10-e7afd763befa.png)
- 
+![Captura de Pantalla 2022-09-26 a la(s) 6 30 04 p  m](https://user-images.githubusercontent.com/93276000/192398414-6e4ca92a-caed-43fd-a92c-3549a7bb80a9.png)
+
  
 PC5
+  
+![Captura de Pantalla 2022-09-26 a la(s) 6 30 42 p  m](https://user-images.githubusercontent.com/93276000/192398487-8dc27525-8ddc-4e15-8dfe-6b6bf96b2333.png)
 
-![image](https://user-images.githubusercontent.com/87861344/192396607-77786f48-d138-48dd-b10b-a22032c4c647.png)
- 
- 
  
 PC6
 
-![image](https://user-images.githubusercontent.com/87861344/192396630-beb636b7-6faf-4acd-b77d-ce1dc553b472.png)
-
+![Captura de Pantalla 2022-09-26 a la(s) 6 31 26 p  m](https://user-images.githubusercontent.com/93276000/192398556-d0e4d28d-31aa-4652-ac0f-5ba48df706de.png)
 
 
 
