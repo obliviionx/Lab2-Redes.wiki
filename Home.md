@@ -6,8 +6,8 @@
 3. Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
 
 PC1
-![image](https://user-images.githubusercontent.com/87861344/192396550-1570aa4b-5fb3-4840-a0d8-7e8092b1d58f.png)
- 
+![image](https://user-images.githubusercontent.com/93276000/192397807-d2f2d697-4c65-497f-b3ea-be5466839074.png)
+
  
 PC2
 ![image](https://user-images.githubusercontent.com/87861344/192396558-c0e0826f-ab10-4249-b58f-745080e32fbd.png)
