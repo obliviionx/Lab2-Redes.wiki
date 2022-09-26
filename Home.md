@@ -7,6 +7,9 @@
 
 PC1
 
+***
+
+
 ![Captura de Pantalla 2022-09-26 a la(s) 6 25 10 p  m](https://user-images.githubusercontent.com/93276000/192397933-7754919a-711b-4bf0-82bb-6d832043726f.png)
 
 
