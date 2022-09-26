@@ -1,7 +1,6 @@
 1. Monte la topología lógica en la sala de redes emulado (topología física) en CISCO Packet Tracer. Utilice los modelos de Switch CISCO Serie 2960 y Router Cisco 2811.
 
-![image](https://user-images.githubusercontent.com/87861344/192396972-e8397bf2-f8c6-4bab-819c-5347bf31fe52.png)
-
+![image](https://user-images.githubusercontent.com/87861344/192397029-2e0abd58-6bea-468c-bde3-b8cda8a58d82.png)
 
 
 3. Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
