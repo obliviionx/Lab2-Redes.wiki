@@ -9,3 +9,4 @@
 * [Punto 5](https://github.com/obliviionx/Lab2-Redes/wiki/Punto-5)
 * [Punto 6](https://github.com/obliviionx/Lab2-Redes/wiki/Punto-6)
 * [Punto 7](https://github.com/obliviionx/Lab2-Redes/wiki/Punto-7)
+* [Conclusiones](https://github.com/obliviionx/Lab2-Redes/wiki/Conclusiones)
