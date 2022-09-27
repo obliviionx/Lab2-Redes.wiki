@@ -1,0 +1,36 @@
+#Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
+
+Para verificar realizamos el comando ipconfig.
+
+PC1
+
+
+![Captura de Pantalla 2022-09-26 a la(s) 6 25 10 p  m](https://user-images.githubusercontent.com/93276000/192397933-7754919a-711b-4bf0-82bb-6d832043726f.png)
+
+
+
+PC2
+
+![Captura de Pantalla 2022-09-26 a la(s) 6 28 49 p  m](https://user-images.githubusercontent.com/93276000/192398281-c9763c99-5140-4b36-9ba4-9808d258958c.png)
+
+ 
+ 
+PC3
+
+![Captura de Pantalla 2022-09-26 a la(s) 6 29 40 p  m](https://user-images.githubusercontent.com/93276000/192398373-4dcc80dc-34b8-452a-98ef-e57797937777.png)
+
+ 
+ 
+PC4
+
+![Captura de Pantalla 2022-09-26 a la(s) 6 30 04 p  m](https://user-images.githubusercontent.com/93276000/192398414-6e4ca92a-caed-43fd-a92c-3549a7bb80a9.png)
+
+ 
+PC5
+  
+![Captura de Pantalla 2022-09-26 a la(s) 6 30 42 p  m](https://user-images.githubusercontent.com/93276000/192398487-8dc27525-8ddc-4e15-8dfe-6b6bf96b2333.png)
+
+ 
+PC6
+
+![Captura de Pantalla 2022-09-26 a la(s) 6 31 26 p  m](https://user-images.githubusercontent.com/93276000/192398556-d0e4d28d-31aa-4652-ac0f-5ba48df706de.png)
