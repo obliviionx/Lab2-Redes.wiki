@@ -1,5 +1,4 @@
-# Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar? Capture la
-verificación realizada.
+# Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router R1. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
 
 Para verificar que Telnet es posible, realizamos un testo desde un computador cualquiera e ingresamos al **command prompt**, alli se
 ingresa el comando _telnet xxxx.xxxx.xxxx.xxxx_ junto a la Ip del dispositivo al que nos queremos conectar, y de esta manera como se
