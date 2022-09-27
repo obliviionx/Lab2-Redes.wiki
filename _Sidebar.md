@@ -2,8 +2,8 @@
 * [Inicio](https://github.com/obliviionx/Lab2-Redes/wiki)
 
 **Desarrollo del laboratorio**
-*[Inicio]
-*[Inicio]
-*[Inicio]
-*[Inicio]
-*[Inicio]
+* [Punto 1](https://github.com/obliviionx/Lab2-Redes/wiki/Punto-1)
+* [Punto 2](https://github.com/obliviionx/Lab2-Redes/wiki/Punto-2)
+* [Punto 3](https://github.com/obliviionx/Lab2-Redes/wiki/Punto-3)
+* [Punto 4](https://github.com/obliviionx/Lab2-Redes/wiki/Punto-4)
+* [Punto 5](https://github.com/obliviionx/Lab2-Redes/wiki/Punto-5)
